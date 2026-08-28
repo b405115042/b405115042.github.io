@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="林澄的數位名片與個人作品介紹" />
+  <title>CHENG LIN — Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="回到首頁">C<span>·</span>L</a>
+    <nav aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#work" data-i18n="navWork">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="controls">
+      <button class="icon-button theme-toggle" aria-label="切換淺色主題" title="切換主題"><span>◐</span></button>
+      <button class="lang-toggle" aria-label="Switch language">EN</button>
+      <a class="availability" href="#contact"><i></i><span data-i18n="available">OPEN TO CONNECT</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">台北 · 數位敘事者 · 2026</p>
+        <h1 class="hero-title">
+          <span class="reveal-line" data-i18n="heroLine1">我把好奇心，</span>
+          <span class="reveal-line accent" data-i18n="heroLine2">設計成體驗。</span>
+        </h1>
+        <p class="intro reveal" data-i18n="heroIntro">嗨，我是林澄，一位介於策略、設計與程式之間的創意工作者。我相信每一個像素，都能讓人更靠近一個好想法。</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#work"><span data-i18n="viewWork">探索我的軌跡</span><b>↘</b></a>
+          <button class="sound-toggle" aria-pressed="false"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span data-i18n="sound">PLAY AMBIENCE</span></button>
+        </div>
+      </div>
+      <div class="hero-visual reveal-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-wrap">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=90" alt="林澄的個人肖像" />
+          <span class="portrait-label label-a">THINK / MAKE / FEEL</span>
+          <span class="portrait-label label-b">01—CREATIVE HUMAN</span>
+        </div>
+        <div class="floating-card card-hello"><small data-i18n="cardHello">目前研究中</small><strong data-i18n="cardHelloTitle">感性科技</strong><span>✦</span></div>
+        <div class="floating-card card-scroll"><span>↓</span><small data-i18n="scroll">SCROLL TO EXPLORE</small></div>
+      </div>
+      <div class="hero-index" aria-hidden="true">01 <span></span> 04</div>
+    </section>
+
+    <section id="about" class="about section-shell">
+      <div class="section-head"><p class="eyebrow">01 / <span data-i18n="aboutLabel">關於我</span></p><p data-i18n="aboutSide">創作，是理解世界的另一種方式。</p></div>
+      <div class="about-layout">
+        <h2 data-i18n="aboutTitle">用理性梳理複雜，<br />用感性留下<span>溫度。</span></h2>
+        <div class="about-copy">
+          <p data-i18n="aboutText">從一杯手沖咖啡的香氣，到城市深夜裡的霓虹反光，我總在收集那些微小卻真實的感受。它們最後會長成品牌、介面，或一段讓人想再多停留一下的旅程。</p>
+          <dl>
+            <div><dt>06+</dt><dd data-i18n="statYears">年跨域創作經驗</dd></div>
+            <div><dt>32</dt><dd data-i18n="statProjects">個完成的專案</dd></div>
+            <div><dt>11</dt><dd data-i18n="statCities">座曾駐足的城市</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="marquee" aria-label="專長"><div><span>BRAND STRATEGY</span><b>✦</b><span>EXPERIENCE DESIGN</span><b>✦</b><span>CREATIVE CODING</span><b>✦</b><span>BRAND STRATEGY</span><b>✦</b><span>EXPERIENCE DESIGN</span><b>✦</b></div></div>
+    </section>
+
+    <section id="work" class="work section-shell">
+      <div class="section-head"><p class="eyebrow">02 / <span data-i18n="workLabel">精選事蹟</span></p><p data-i18n="workSide">把靈感做成值得被記住的事。</p></div>
+      <div class="projects">
+        <article class="project project-large"><a href="#contact" class="project-link"><div class="project-image"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1500&q=85" alt="山景與自然專案" /><div class="image-tint"></div><span class="project-no">01</span><span class="arrow">↗</span></div><div class="project-meta"><div><p>2025 · BRAND EXPERIENCE</p><h3 data-i18n="project1">山海之間，找回呼吸。</h3></div><span data-i18n="project1Tag">森語旅宿品牌再造</span></div></a></article>
+        <article class="project"><a href="#contact" class="project-link"><div class="project-image"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7452?auto=format&fit=crop&w=1200&q=85" alt="星空創作專案" /><span class="project-no">02</span><span class="arrow">↗</span></div><div class="project-meta"><div><p>2024 · DIGITAL STORY</p><h3 data-i18n="project2">來自宇宙的晚安。</h3></div><span data-i18n="project2Tag">沉浸式聲光展</span></div></a></article>
+        <article class="project"><a href="#contact" class="project-link"><div class="project-image"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="現代工作室空間" /><span class="project-no">03</span><span class="arrow">↗</span></div><div class="project-meta"><div><p>2023 · EDITORIAL</p><h3 data-i18n="project3">把工作，變成生活。</h3></div><span data-i18n="project3Tag">新型態工作誌</span></div></a></article>
+      </div>
+    </section>
+
+    <section class="manifesto section-shell"><p class="eyebrow">03 / MANIFESTO</p><p class="manifesto-text" data-i18n="manifesto">好的設計不是裝飾。<br />它是一次真誠的<span>相遇。</span></p><div class="manifesto-stamp">C<br />L<br /><i>✦</i></div></section>
+
+    <section id="contact" class="contact section-shell">
+      <div class="contact-orb" aria-hidden="true"></div>
+      <p class="eyebrow">04 / <span data-i18n="contactLabel">開始對話</span></p>
+      <h2 data-i18n="contactTitle">下一個好故事，<br /><span>一起開始吧。</span></h2>
+      <a class="email-link" href="mailto:hello@chenglin.studio">hello@chenglin.studio <b>↗</b></a>
+      <div class="contact-bottom"><p data-i18n="contactNote">目前開放品牌合作、創意顧問與有趣的對話。</p><div class="socials"><a href="#contact">Instagram</a><a href="#contact">LinkedIn</a><a href="#contact">Behance</a></div></div>
+    </section>
+  </main>
+  <footer><span>© 2026 CHENG LIN</span><span data-i18n="footer">DESIGNED WITH CURIOSITY IN TAIPEI</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
